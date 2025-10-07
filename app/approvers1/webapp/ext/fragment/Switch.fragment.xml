@@ -1,0 +1,4 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+<Switch  core:require="{ handler: 'approvers1/ext/fragment/Switch'}" id="switchstatis" type="AcceptReject" state="{activeStatus}"  change="handler.onPress"/>
+	<!-- <Button core:require="{ handler: 'approvers1/ext/fragment/Switch'}" text="Sample Text" press="handler.onPress" /> -->
+</core:FragmentDefinition>
